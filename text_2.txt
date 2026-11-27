@@ -1,0 +1,3 @@
+variant = 2
+theme = standart
+status = draft
